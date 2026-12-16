@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Private Bar | The Gilded Hour</title>
+    <meta name="description" content="Design stock craft cocktail bar site with cocktail menu, recipe archive, journal, events, and visit details." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Karla:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="events" data-nav="events">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Events and hires</p>
+        <h1>A quiet room for a proper evening.</h1>
+        <p class="lede">The private room holds sixteen seated or twenty standing, with its own bar and a short set menu.</p>
+      </section>
+      <section class="section info-section" aria-label="Private Bar">
+        <div class="info-block">
+          <h2>What is included</h2>
+          <p>Room hire includes a dedicated bartender, a welcome cocktail, and three snacks per guest.</p>
+          <div class="info-cards"><article class="info-card"><h3>Seated dinner</h3><p>Up to sixteen guests with a set cocktail menu.</p></article><article class="info-card"><h3>Standing evening</h3><p>Up to twenty guests with bar service at the back counter.</p></article><article class="info-card"><h3>Time window</h3><p>Three hours, with an option to extend by the hour.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Drinks for groups</h2>
+          <p>We suggest three cocktails plus a zero-proof option, agreed a week before so the bar is set up properly.</p>
+          <ul class="info-list"><li>Welcome cocktail on arrival</li><li>Three-cocktail set menu</li><li>Zero-proof alternatives included</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Booking</h2>
+          <p>Send the date, guest count, and occasion to the bar desk. We reply within two working days with a quote and terms.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
