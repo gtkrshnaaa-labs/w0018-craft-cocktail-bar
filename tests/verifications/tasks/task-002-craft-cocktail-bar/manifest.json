@@ -26,16 +26,16 @@
     "title": "The Gilded Hour Cocktail Bar complete site from PRD",
     "summary": "Design stock craft cocktail bar site with cocktail menu, recipe archive, journal, events, and visit details.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:39:50.223059Z",
-    "sealed_at": "2026-12-16T12:39:50.223059Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:59:01.560467Z",
+    "sealed_at": "2026-12-16T21:59:01.560467Z"
   },
   "project": {
     "name": "The Gilded Hour Cocktail Bar",
     "path": "w0018-craft-cocktail-bar",
     "branch": "devv",
-    "commit": "61d2ca527f2ef686266c719826c6991811dd592f",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "d7fb5174102eacd722539e94cacf331c1252c010",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1a129f2bf2d4956d591f6aa5975ad09da78e742b10aa1d018fb45e535b36515f",
-      "bytes": 286010
+      "sha256": "daf7ed7ea2e104409eada1b0308f7dce4b54b2ed241ae0409948834ade136db7",
+      "bytes": 349403
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "63e8fe7cc284b01807b78a6a6d96f1278699e5af30dc28a9dc0b161609d5fc86",
-      "bytes": 195938
+      "sha256": "c8a29c82423823d88583e7e0af46218c16c3eef215a91b91932a0d3d50f27972",
+      "bytes": 253511
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/cocktails.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0283a67937e5273b966dc02a4c504c3d290b54f450a817698225fe3a2aa56b29",
-      "bytes": 162454
+      "sha256": "88685660bd6e240884045f56fd497248ad8de63abec081a3b820b65821705b6e",
+      "bytes": 183217
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/cocktails.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7ddb4ee55dcea732cdf1f92a7b6d53acf22aef29aefd41d0d422c1b9ea81b62a",
-      "bytes": 114217
+      "sha256": "40d482a7e77ac8b8943037b3e2602b95ba07b869998e585c9e6045ac318b6e00",
+      "bytes": 144911
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/cocktails.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d1d5a440f503bf86d73ad9e71473fe66d98153e1b85645f7b4877b6cbc9a4c6e",
-      "bytes": 92300
+      "sha256": "c9aa331ce55306352469ac602439043b012298ea9e95a0bba7bd2df60c44d57f",
+      "bytes": 99238
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/cocktails.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "cf278aa27cdd9546331095411d038897935aa5c038c5fcdc6678bca27ed4fd18",
-      "bytes": 99286
+      "sha256": "bb8ed3de309e31992326f707c73abcd2c0318b74418fd377a4e5da6b176737c6",
+      "bytes": 108982
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/cocktails.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a692c76e350d1a1b281141a7dd11f8978442cd9306f4656b5c9574108378f9cd",
-      "bytes": 99775
+      "sha256": "93c6203f6d626f9bc4d1ec7c9fc334ccad14f13af579ed9d343c80ee3ef8841e",
+      "bytes": 99305
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/cocktails.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e47a48c2afe4502dc849bcb564ba3739afd67df1de0228ed1bbcd93f94659292",
-      "bytes": 45762
+      "sha256": "ab27b83ded81f19f0a5e63e2546d768af64c1a3236e4798c6424e56ffb20f156",
+      "bytes": 106774
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/cocktails.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c5fb4f2e71fa67694d83590c2c06ea4291ecf4918abf26e3f9966960f80bfb24",
-      "bytes": 36689
+      "sha256": "f5837e0ef1bdc4be68cf998358030fda7663df130489d0fc1ac3a2e5c8ea0d39",
+      "bytes": 119180
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/cocktails.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4f821a9dc1fef6a685d4c3caf93561a29411ea4fb5ce6ede8d8cf1f3db39c417",
-      "bytes": 34485
+      "sha256": "ae8ee64c1e5d61ed15d7c602f90f0e174f38bec3e19234ac185e405e413d6873",
+      "bytes": 115180
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/cocktails.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "972b4cab68b54babd00f3674d1286531aa69dd25023c1097c19917ffec69fa5e",
-      "bytes": 166037
+      "sha256": "71f593a1f812bce2ca79e8a83f5726b23f5e6999f28744e616a1aaaaeab983d1",
+      "bytes": 183894
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/cocktails/emerald-gimlet.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7eacb609e22c63d074ca0d7f928ef8586bbdfd689d8c529c2df5a009a2f952b9",
-      "bytes": 159689
+      "sha256": "06dd010ed6ff27ab5ab9b44dde6a9022f0f9e1e837517d5863deade9ae47faaf",
+      "bytes": 195626
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/cocktails/emerald-gimlet.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8f66f17ea605c3556612a2ff2efbe992828daee207a59d78e9c3c9e4ecb6c135",
-      "bytes": 119505
+      "sha256": "fb110f1070331f7022ecf96a975746bcfb0096ea16498729e532633584246fd3",
+      "bytes": 159808
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6ccacfd1622b622066cca49b449efeb7c826a28a649c15a9d3e677d30d3fa531",
-      "bytes": 165348
+      "sha256": "ba66a4d91126a7cbffc73d070b5c14815343c4c380c1ec6abe74a87868106333",
+      "bytes": 126539
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-clear-ice-matters.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e1a3ba9ec7b9b42fea4457a90035925e78b16ca777519d2285215d4dd22ad910",
-      "bytes": 116282
+      "sha256": "29bb19865d438a63fed232de54715c563611b37f30b64a90d7c390ea84f94a94",
+      "bytes": 143585
     },
     {
       "id": "visit-desktop",
       "file": "16-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9333afbc20dd4eeb7ab23d2e1b456239cd93fbba9e8da1afb2e1eb27b374e107",
-      "bytes": 119479
+      "sha256": "6394a29c5c458a23196caa642809fa1c6fdcb20fd19e379375a478a078f1e46f",
+      "bytes": 119828
     },
     {
       "id": "events-desktop",
       "file": "17-events-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-events-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-events-desktop.jpg",
       "state": "desktop",
       "page": "/pages/events.html",
       "feature": "events",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "942cb57d82d5fc3fddbf69e7b87d7b4620f497b42391b9d44e05b2ad4be7a3cb",
-      "bytes": 123547
+      "sha256": "b5ea69605f0dfaa59b0ab11753bae4e238e890a3024cd5a113edde3c25c5575e",
+      "bytes": 123305
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:39:50.223059Z",
-    "markdownSha256": "ae6ee1713479f9758b041a121a582dce2965d16766ad912f8d313d146de5bb05",
-    "pdfSha256": "36b4d94508e1dd930284a1780dda6f9b1ebcfe6cd0d2272df70fa629fa6f4e66",
-    "seal": "ac44c0c6b9a8c033a3b32dfd7889c21183fdaaea6055c16343dd9eeb4463b0ea"
+    "runAt": "2026-12-16T21:59:01.560467Z",
+    "markdownSha256": "c8f4cc4df77ae3ded096d92abab1d31e69fee65834c1384bc56e3d137c4edc45",
+    "pdfSha256": "f7cb1985807a49424e1ead12f904aa3e7b42c43a4f28c054693dd6b891f38b57",
+    "seal": "996020cf5906f82e9c8a68861974383735aafca19daebde444c54e89709d8fe0"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:39:50.223059Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:59:01.560467Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "ac44c0c6b9a8c033a3b32dfd7889c21183fdaaea6055c16343dd9eeb4463b0ea",
+    "digest": "996020cf5906f82e9c8a68861974383735aafca19daebde444c54e89709d8fe0",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
