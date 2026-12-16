@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-16T12:39:51.140229Z",
+  "project": "The Gilded Hour Cocktail Bar",
+  "packages": [
+    {
+      "id": "task-002-craft-cocktail-bar",
+      "path": "tasks/task-002-craft-cocktail-bar",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "ac44c0c6b9a8c033a3b32dfd7889c21183fdaaea6055c16343dd9eeb4463b0ea"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 11,
+    "tests_total": 11,
+    "accessibility_violations": 0
+  },
+  "seal": "9e01c80368669ff6b10c2de0c9de86b0f14b5dffb34a0b5382cbfef44fdbbf20"
+}
